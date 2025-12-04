@@ -40,27 +40,28 @@ const htmlCode = `<!DOCTYPE html>
       color: #000;
       font-weight: 700;
     }
-    /* NEW STYLES FOR STUDIO LINK */
-    .studio-link-container {
+    footer {
       margin-top: 5rem;
-      border-top: 4px solid #000;
       padding-top: 2rem;
+      border-top: 1px solid #ddd;
     }
-    .studio-cta {
-      display: inline-flex;
-      align-items: center;
-      font-size: 2rem;
-      font-weight: 700;
+    .footer-links {
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.5rem;
+    }
+    .footer-links a {
+      color: #333;
       text-decoration: none;
-      color: #000;
-      transition: letter-spacing 0.3s ease;
+      font-size: 0.95rem;
     }
-    .studio-cta:hover {
-      letter-spacing: 2px;
+    .footer-links a:hover {
+      text-decoration: underline;
     }
-    .arrow {
-      margin-left: 15px;
-      font-size: 1.5rem;
+    .footer-copy {
+      font-size: 0.85rem;
+      color: #888;
     }
   </style>
 </head>
@@ -90,12 +91,15 @@ const htmlCode = `<!DOCTYPE html>
     </p>
   </section>
 
-  <footer class="studio-link-container">
-    <p style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; color: #666; margin-bottom: 0.5rem;">The Work</p>
-    <a href="/studio" class="studio-cta">
-      Enter The Studio
-      <span class="arrow">→</span>
-    </a>
+  <footer>
+    <div class="footer-links">
+      <a href="mailto:info@blktrail.com">Email</a>
+      <a href="https://linkedin.com" target="_blank">LinkedIn ↗</a>
+      <a href="https://instagram.com" target="_blank">Instagram ↗</a>
+      <a href="https://youtube.com" target="_blank">YouTube ↗</a>
+      <a href="https://spotify.com" target="_blank">Spotify ↗</a>
+    </div>
+    <p class="footer-copy">© 2025 Carter Benoît-Myer</p>
   </footer>
 </body>
 </html>`;
